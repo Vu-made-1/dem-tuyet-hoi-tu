@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Đêm Tuyết Hội Tụ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header class="top-bar">
+    <div id="brandTitle" class="brand"></div>
+    <div class="top-actions">
+      <button id="audioBtn" class="icon-btn" type="button" aria-pressed="false">
+        <svg id="audioIconOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+          <line x1="22" y1="9" x2="16" y2="15"></line>
+          <line x1="16" y1="9" x2="22" y2="15"></line>
+        </svg>
+        <svg id="audioIconOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <span class="btn-label" id="audioLabel"></span>
+      </button>
+      <button id="hideUiBtn" class="icon-btn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </svg>
+        <span class="btn-label" id="hideUiLabel"></span>
+      </button>
+    </div>
+  </header>
+
+  <aside id="lettersPanel" class="letters-panel">
+    <div class="stack-wrapper">
+      <div id="stackStage" class="stack-stage">
+        <div id="doneCard" class="done-card" aria-live="polite">
+          <h2 id="doneTitle"></h2>
+          <p id="doneMessage"></p>
+          <div class="done-actions">
+            <button id="rereadBtn" class="icon-btn" type="button"></button>
+            <button id="replayAllBtn" class="icon-btn" type="button"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-footer">
+        <span id="stackStatus"></span>
+        <button id="resetStackBtn" class="text-link-btn hidden" type="button"></button>
+      </div>
+    </div>
+  </aside>
+
+  <button id="restoreUiBtn" class="icon-btn restore-ui-btn" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path>
+      <circle cx="12" cy="12" r="3"></circle>
+    </svg>
+    <span id="restoreUiLabel"></span>
+  </button>
+
+  <script src="./app.js"></script>
+</body>
+</html>

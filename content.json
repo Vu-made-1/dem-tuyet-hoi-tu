@@ -1,0 +1,63 @@
+{
+  "pageTitle": "Gửi em iu thông điệp giáng sinh",
+  "brand": "Lê Hoàng Vũ lun iuu em",
+  "canvasAriaLabel": "Cây thông tuyết bên trái với các hạt tuyết chi tiết phân bố xung quanh",
+  "lettersAriaLabel": "Chồng ba lá thư Giáng sinh",
+  "controls": {
+    "audioOff": "Nhạc đêm",
+    "audioOn": "Đang phát",
+    "audioAriaLabel": "Bật hoặc tắt âm nhạc hộp nhạc",
+    "hideUi": "Ngắm cảnh",
+    "hideUiAriaLabel": "Ẩn giao diện để ngắm trọn khung cảnh",
+    "restoreUi": "Hiện lại",
+    "restoreUiAriaLabel": "Hiện lại điều khiển"
+  },
+  "letters": [
+    {
+      "id": 1,
+      "title": "Gửi em người giữ hơi ấm của mùa đông",
+      "orderLabel": "Lá thư 1 / 3",
+      "paragraphs": [
+        "Có những buổi tối cuối năm thật tĩnh lặng, khi từng bông tuyết nhỏ cứ lặng lẽ rơi mà chẳng cần ai gọi tên. Nhưng chỉ cần có ai đóa để nhớ, để yêu thương, cả khoảng trời lạnh giá bỗng hóa thành điều gì đó dịu dàng đến lạ.",
+        "Cảm ơn em vì đã xuất hiện và ở bên cạnh anh, Anh iuu em lứm Thảo ưiiii."
+      ],
+      "signature": "Từ những bông tuyết đầu tiên tựa như những mảnh ghép để chúng ta xây thành câu chuyện.",
+      "pullHint": "Tiếp theo"
+    },
+    {
+      "id": 2,
+      "title": "Ánh đèn nhỏ giữa đêm dài",
+      "orderLabel": "Lá thư 2 / 3",
+      "paragraphs": [
+        "Người ta vẫn nói, mùa đông đẹp nhất không phải là lúc tuyết rơi nhiều nhất, mà là khoảnh khắc có một người cùng ta đi qua mùa đông.",
+        "Thảo ưi, con đường phía trước vốn dĩ chẳng ai biết sẽ dẫn đến đâu, nhưng anh muốn được cùng em thắp sáng từng bước đi, cùng nhau viết nên những điều đẹp đẽ.",
+        "Mong rằng chúng ta sẽ cùng nhau đi đến cuối câu chuyện, như những ánh đèn nhỏ luôn quây quần, thắp sáng cây thông giữa mùa đông."
+      ],
+      "signature": "Từ những bông tuyết đang rơi tạo thành con đường sáng lạng dẫn đến ước mơ.",
+      "pullHint": "Tiếp theo"
+    },
+    {
+      "id": 3,
+      "title": "Nguyện ước dưới ngôi sao",
+      "orderLabel": "Lá thư 3 / 3",
+      "paragraphs": [
+        "Có lẽ điều đẹp nhất của mùa Giáng Sinh không nằm ở những món quà dưới gốc thông, mà là có một người khiến ta mong muốn được cùng nhau đón thêm thật nhiều mùa đông nữa.",
+        "Thảo à, mong rằng dù mai này con đường phía trước có dẫn chúng ta đến đâu,Thì anh vẫn có thể là người cùng em ngắm những ánh đèn, chia sẻ những niềm vui nhỏ bé và viết tiếp câu chuyện của chúng ta.",
+        "Điều ước của anh đó là em Thảo à, Chúc em một mùa giáng sinh vui vẻ ạ."
+      ],
+      "signature": "Gửi Thảo ngừi anh iuu",
+      "pullHint": "Hoàng Vũ"
+    }
+  ],
+  "doneCard": {
+    "title": "Giáng Sinh An Lành",
+    "message": "Cả ba lá thư đã được mở ra và cây thông tuyết bên cạnh đã trọn vẹn ánh sáng.",
+    "rereadButton": "Đọc lại chồng thư",
+    "replayButton": "Tan thành tuyết"
+  },
+  "footer": {
+    "remainingTemplate": "Còn {count} lá thư trên chồng giấy",
+    "allOpened": "Đã mở hết 3 lá thư",
+    "resetButton": "Xếp lại & tan tuyết"
+  }
+}
